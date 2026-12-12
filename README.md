@@ -2,12 +2,14 @@
 
 # 🛡️ ShipGuard
 
-**Check a homepage, understand its browser protections, and track what changes after you ship.**
+**ShipGuard checks your homepage’s security headers and cookie settings, recommends fixes, and shows what changed between deployments.**
+
+**Live demo · [shipguard-audit.vercel.app ↗](https://shipguard-audit.vercel.app/)**
 
 [![Open ShipGuard](https://img.shields.io/badge/Open_ShipGuard-63efd0?style=for-the-badge&logo=vercel&logoColor=07141b)](https://shipguard-audit.vercel.app/)
 [![Node.js](https://img.shields.io/badge/Node.js-24-17232c?style=for-the-badge&logo=nodedotjs)](https://nodejs.org/)
 
-[Live app](https://shipguard-audit.vercel.app/) · [Try a review](#try-a-review) · [Run locally](#run-locally) · [Deploy](#deploy)
+[Try a review](#try-a-review) · [Run locally](#run-locally) · [Deploy](#deploy)
 
 </div>
 
